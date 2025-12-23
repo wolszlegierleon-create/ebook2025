@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Jak łatwo zarobić pieniądze w 2025</title>
+<style>
+    body { font-family: Arial, sans-serif; margin:0; padding:0; background:#121212; color:#fff; }
+    header { background:#1f1f1f; padding:30px 0; text-align:center; }
+    header h1 { color:#00ffcc; font-size:2em; margin:0; }
+    .container { max-width: 900px; margin: auto; padding:20px; }
+    .ebook-cover { max-width:300px; display:block; margin:20px auto; border-radius:10px; box-shadow:0 0 15px rgba(0,255,204,0.5); }
+    .cta { text-align:center; margin:30px 0; }
+    .cta button { background:#00ffcc; color:#000; border:none; padding:15px 30px; font-size:1.2em; cursor:pointer; border-radius:10px; transition:0.3s; }
+    .cta button:hover { background:#00ddb3; }
+    section { margin-bottom:40px; }
+    h2 { color:#00ffcc; margin-bottom:10px; }
+    p { line-height:1.6; }
+    ul { line-height:1.6; }
+    footer { background:#1f1f1f; text-align:center; padding:20px 0; color:#777; }
+</style>
+</head>
+<body>
+
+<header>
+    <h1>Jak łatwo zarobić pieniądze w 2025</h1>
+</header>
+
+<div class="container">
+
+    <img src="A_cover_page_and_table_of_contents_for_an_e-book_t.png" alt="Okładka e-booka" class="ebook-cover">
+
+    <div class="cta">
+        <button onclick="window.location.href='https://www.paypal.com/paypalme/twój_link_do_platności'">Kup teraz</button>
+    </div>
+
+    <section>
+        <h2>O e-booku</h2>
+        <p>Chcesz zarabiać w internecie w 2025, ale nie wiesz jak zacząć? Ten e-book pokaże Ci praktyczne sposoby, które działają od razu, nawet jeśli dopiero startujesz. W środku znajdziesz:</p>
+        <ul>
+            <li>Freelance i zdalne zlecenia nocą</li>
+            <li>Tworzenie i sprzedaż e-booków</li>
+            <li>Handel online i dropshipping</li>
+            <li>Streaming i content online</li>
+            <li>Microtaski, ankiety i crypto</li>
+            <li>Marketing, promocja i automatyzacja</li>
+        </ul>
+    </section>
+
+    <section>
+        <h2>Fragmenty e-booka</h2>
+        <p>„Najpierw musisz wiedzieć jedną rzecz: kasa w internecie nie spada z nieba, ale jest w zasięgu ręki, jeśli wiesz, co robić…”</p>
+        <p>„Nocą masz przewagę – mniej ludzi w sieci, spokój, czas na tworzenie i eksperymenty…”</p>
+    </section>
+
+    <div class="cta">
+        <button onclick="window.location.href='https://www.paypal.com/paypalme/twój_link_do_platności'">Kup teraz</button>
+    </div>
+
+</div>
+
+<footer>
+    &copy; 2025 Twój Nick. Wszystkie prawa zastrzeżone.
+</footer>
+
+</body>
+</html>
